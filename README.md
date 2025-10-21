@@ -1,0 +1,2 @@
+# RebornLauncher
+auto updates
